@@ -8,7 +8,7 @@ Import the coupondunia file and pass the website name as params to the search_pa
 `from coupondunia import search_page`<br>
 `print search_page('olacabs')`
 
-### How to use the API directly
+### How to directly use the API 
 This API is available on heroku at https://tranquil-brook-4951.herokuapp.com.<br>
 This can be used directly by just passing search parameters.<br>
 Example - https://tranquil-brook-4951.herokuapp.com/search?search=olacabs <br>
